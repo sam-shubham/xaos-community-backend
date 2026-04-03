@@ -1,0 +1,18 @@
+[project]
+name = "xaos-community"
+version = "0.1.0"
+description = "FastAPI backend for xaos community"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+  "fastapi",
+  "uvicorn[standard]",
+  "pydantic[email]",
+  "python-multipart",
+  "pytest",
+  "httpx"
+]
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
